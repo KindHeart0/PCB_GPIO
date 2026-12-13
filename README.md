@@ -75,7 +75,7 @@ Hardware design is available. Functional validation results have not been docume
 
 ## 9. Acknowledgements
 
-PCB manufacturing support was provided by JLCPCB. This project was developed as part of TomiRobo at the University of Toyama.
+Component footprints were sourced from [Ultra Librarian](https://www.ultralibrarian.com/). PCB manufacturing support was provided by JLCPCB. This project was developed as part of TomiRobo at the University of Toyama.
 
 ## 10. License
 
