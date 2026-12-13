@@ -1,42 +1,74 @@
 # GPIO PCB
 
-Custom microcontroller and peripheral interface board developed at TomiRobo, University of Toyama.
+![GPIO PCB 3D rendering](images/gpio_3d.webp)
 
-**Status: Hardware design available; functional validation not documented.**
+## 1. Overview
 
-## Hardware specifications
+The GPIO PCB is a microcontroller-based GPIO and communication interface board developed by TomiRobo at the University of Toyama.
 
-| Subsystem | Component / specification |
+## 2. PCB Overview
+
+The illustration above is a 3D rendering of the PCB design. The board has four copper layers and a nominal thickness of 1.6 mm.
+
+## 3. Hardware Specifications
+
+| Subsystem | Component or interface |
 |---|---|
-| MCU | STM32G474CBTx |
-| External crystal | XRCGE25M000FBA1AR0 |
-| IMU | ICM-45686 |
-| CAN interfaces | 2 × ATA6561 |
-| RS-485 | MAX3485 |
+| Microcontroller | STM32G474CBTx |
+| External crystal | 25 MHz, XRCGE25M000FBA1AR0 |
+| Inertial measurement unit | ICM-45686 |
+| CAN | 2 × ATA6561 transceivers |
+| RS-485 | MAX3485 transceiver |
 | DC-DC converter | M78AR05-0.5 |
 | 3.3 V regulator | AZ1117CH-3.3TRG1 |
 | MOSFET | AO3400A |
-| Debug connector | FTSH-107-01-L-DV-K-A |
-| PCB | 4 copper layers, 1.6 mm |
+| Heater | PWM-controlled resistive heater circuit |
+| Debugging | SWD |
+| External interfaces | GPIO and PWM |
+| Input and supply rails | Nominal 24 V input; 5 V and 3.3 V rails |
 | CAD | KiCad 10 |
 
-## Architecture
+## 4. Development Status
 
-The design combines an STM32G4 microcontroller, inertial sensing, CAN and RS-485 physical interfaces, external GPIO connectors and onboard power conversion. The PCB includes four M3 mounting holes, status LEDs, a DIP switch, solder jumpers and test points.
+Hardware design is available. Functional validation results have not been documented.
 
-## Design documentation
+## 5. Repository Structure
 
-- [Hardware specifications and design notes](docs/hardware.md)
-- [TomiRobo technical blog](https://sites.google.com/view/tomirobo/activity/tech-blog) — a dedicated article is planned.
+```text
+.
+├── README.md
+├── .gitignore
+├── hardware/
+│   ├── GPIO.kicad_pro
+│   ├── GPIO.kicad_sch
+│   ├── GPIO.kicad_pcb
+│   ├── RS485_MAX485E.kicad_sch
+│   ├── PCU.kicad_sch
+│   ├── CANFD.kicad_sch
+│   └── IMU_ICM.kicad_sch
+├── docs/
+│   ├── hardware.md
+│   └── schematic.pdf
+└── images/
+    └── gpio_3d.webp
+```
 
-## Validation
+## 6. Schematic
 
-Measured performance, firmware and functional test results are not documented. The hardware design should not be treated as a validated production design.
+- [KiCad project](hardware/GPIO.kicad_pro)
+- [KiCad schematic](hardware/GPIO.kicad_sch)
+- [KiCad PCB layout](hardware/GPIO.kicad_pcb)
+- [Schematic PDF](docs/schematic.pdf)
 
-## Acknowledgements
+## 7. Technical Documentation
 
-PCB manufacturing support was provided by JLCPCB. Developed as part of TomiRobo.
+- [Hardware documentation](docs/hardware.md)
+- [TomiRobo technical blog](https://sites.google.com/view/tomirobo/activity/tech-blog) — a dedicated article about this board is planned and has not been published.
 
-## License
+## 8. Acknowledgements
+
+PCB manufacturing support was provided by JLCPCB. This project was developed as part of TomiRobo at the University of Toyama.
+
+## 9. License
 
 No open-source license has been specified.

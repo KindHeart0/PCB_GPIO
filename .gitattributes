@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve native KiCad design files byte-for-byte.
+*.kicad_pcb -text
+*.kicad_pro -text
+*.kicad_sch -text

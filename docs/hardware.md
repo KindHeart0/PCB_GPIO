@@ -1,19 +1,36 @@
-# Hardware design notes
+# Hardware Documentation
 
-## Scope
-This document records the hardware implementation; it does not establish measured performance.
+This document summarizes the supplied KiCad design and project information. It does not provide circuit analysis or establish measured performance.
 
-## Processing and sensing
-The STM32G474CBTx is paired with an XRCGE25M000FBA1AR0 crystal. The ICM-45686 provides inertial sensing. The board includes an SWD connector and SPI-related nets.
+## Project
 
-## Communication
-Two ATA6561 CAN transceivers and one MAX3485 RS-485 transceiver are present. Three 120-ohm resistors are included in the layout. Actual bus configuration and termination requirements depend on the installation.
+- Application: Microcontroller-based GPIO and communication interface board
+- Organization: TomiRobo, University of Toyama
+- Status: Hardware designed; functional validation is not documented
+- PCB manufacturing support: JLCPCB
 
-## Power
-The layout includes M78AR05-0.5 and AZ1117CH-3.3TRG1 power conversion components, with nets labeled +24V and +5V. The AO3400A MOSFET is also present. Supply limits and thermal performance have not been validated here.
+## Hardware
 
-## PCB
-Four copper layers, nominal thickness 1.6 mm, four M3 mounting holes. Designed in KiCad 10. The board includes LEDs, DIP and push switches, solder jumpers and test points.
+| Subsystem | Component or interface |
+|---|---|
+| Microcontroller | STM32G474CBTx |
+| External crystal | 25 MHz, XRCGE25M000FBA1AR0 |
+| Inertial measurement unit | ICM-45686 |
+| CAN | 2 × ATA6561 transceivers |
+| RS-485 | MAX3485 transceiver |
+| DC-DC converter | M78AR05-0.5 |
+| 3.3 V regulator | AZ1117CH-3.3TRG1 |
+| MOSFET and heater | AO3400A; PWM-controlled resistive heater circuit |
+| Debugging | SWD |
+| External interfaces | GPIO and PWM |
+| Input and supply rails | Nominal 24 V input; 5 V and 3.3 V rails |
 
-## Verification plan
-Check supply rails and current consumption, SWD access, IMU communication, CAN and RS-485 communication, and GPIO operation. These are proposed checks, not completed tests.
+The PCB design specifies four copper layers and a nominal thickness of 1.6 mm. Existing project notes record four mounting holes, three 120-ohm resistors, status LEDs, switches, solder jumpers, and test points. The supplied files use the KiCad 10 file format.
+
+## Schematic files
+
+The top-level `GPIO.kicad_sch` retains its original absolute paths for the `PCU`, `CANFD`, and `IMU_ICM` sheets. Those sheet files are included in `hardware/` unchanged, but the absolute references may need relinking when the project is opened outside its original environment. The KiCad files have been preserved byte-for-byte.
+
+## Verification
+
+Functional validation results, firmware, and measured performance are not documented.
