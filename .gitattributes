@@ -5,3 +5,7 @@
 *.kicad_pcb -text
 *.kicad_pro -text
 *.kicad_sch -text
+
+# Preserve exported 3D model files byte-for-byte.
+*.step -text -diff
+*.stl -text -diff
