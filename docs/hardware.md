@@ -29,7 +29,7 @@ The PCB design specifies four copper layers and a nominal thickness of 1.6 mm. E
 
 ## Schematic files
 
-The top-level `GPIO.kicad_sch` retains its original absolute paths for the `PCU`, `CANFD`, and `IMU_ICM` sheets. Those sheet files are included in `hardware/` unchanged, but the absolute references may need relinking when the project is opened outside its original environment. The KiCad files have been preserved byte-for-byte.
+The top-level `GPIO.kicad_sch` references the `PCU`, `RS485_MAX485E`, `CANFD`, and `IMU_ICM` sheets by relative filename. All referenced schematic files are included in `hardware/`, allowing the hierarchy to resolve when the project is opened from another directory.
 
 ## Verification
 
