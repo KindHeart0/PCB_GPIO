@@ -1903,7 +1903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c0b4975-dd31-40f4-934f-5e52f458ff58")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR046"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1964,7 +1964,7 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/24f61793-8b19-4863-9d04-52d0b287f35f"
-					(reference "#PWR048")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -2064,7 +2064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4731cae8-bd98-408f-a745-799dde3ad6d2")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR042"
 			(at 143.51 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2124,7 +2124,7 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/24f61793-8b19-4863-9d04-52d0b287f35f"
-					(reference "#PWR044")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -2142,7 +2142,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f0cdc0c-7531-4771-a5db-1b17af461ae8")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR044"
 			(at 157.48 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2202,7 +2202,7 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/24f61793-8b19-4863-9d04-52d0b287f35f"
-					(reference "#PWR046")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -2306,7 +2306,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56f38368-a8f6-4584-a33a-7471365be513")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR045"
 			(at 175.26 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2367,7 +2367,7 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/24f61793-8b19-4863-9d04-52d0b287f35f"
-					(reference "#PWR047")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -2385,7 +2385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c5a3d60-e1cc-4c46-9d37-d2f5d1f03303")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR043"
 			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2445,7 +2445,7 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/24f61793-8b19-4863-9d04-52d0b287f35f"
-					(reference "#PWR045")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -2722,7 +2722,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b4df960-c6bd-4b2c-8160-221bc7576484")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR041"
 			(at 133.35 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2782,7 +2782,7 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/24f61793-8b19-4863-9d04-52d0b287f35f"
-					(reference "#PWR043")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)

@@ -13168,7 +13168,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CANFD.kicad_sch"
+		(property "Sheetfile" "GPIO_CAN.kicad_sch"
 			(at 215.9 102.1846 0)
 			(hide yes)
 			(show_name no)

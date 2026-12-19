@@ -1482,31 +1482,9 @@
 			(uuid "966b290b-0f21-469c-b545-fd870fd5e771")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "U4")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "U7")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "U4")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -1589,12 +1567,6 @@
 					(unit 1)
 				)
 			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
 		)
 	)
 	(symbol
@@ -1609,7 +1581,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "484d2b92-3a5b-4675-82eb-18243f664691")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR059"
 			(at 186.69 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -1667,31 +1639,9 @@
 			(uuid "1be7fc95-9082-480f-a164-1f73fae2247f")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "#PWR018")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR018")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -1774,21 +1724,9 @@
 			(uuid "275e9074-0ade-4a64-84f6-b71aea9ef231")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "U3")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "U6")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -1806,7 +1744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "521a8fb6-f33c-4861-a0b9-379011825e9b")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR060"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1865,31 +1803,9 @@
 			(uuid "13c62b3d-2057-4e0c-ab46-08cb125aa795")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "#PWR016")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR016")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -1906,7 +1822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "556c18a8-00c7-470a-a2af-9d3e6033cfa7")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR055"
 			(at 132.08 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -1964,21 +1880,9 @@
 			(uuid "ce6632aa-59bc-4e75-b9fd-ec338e78174c")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR079")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR079")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -2058,31 +1962,9 @@
 			(uuid "23662593-5a4c-4f93-82c2-13819cfadfd2")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "C38")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "C22")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "C38")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "C38")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -2161,12 +2043,6 @@
 		(instances
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
 					(reference "TP1")
 					(unit 1)
 				)
@@ -2266,31 +2142,9 @@
 			(uuid "9449202b-f505-4390-bb57-cf6e8bde4bc5")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "D1")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "D6")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "D1")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -2308,7 +2162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92fdce83-a5d3-4585-9178-ffde7702e360")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR058"
 			(at 172.72 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2366,31 +2220,9 @@
 			(uuid "2534dfe2-3dd9-4ce5-b3c6-b938c1377b94")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "#PWR017")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR017")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -2490,31 +2322,9 @@
 			(uuid "c270a7e9-b92d-4c64-99e6-521d192c9f72")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "D14")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "D7")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "D14")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -2532,7 +2342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b38c3716-b2cd-4516-b973-c33492fc6c36")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR057"
 			(at 158.75 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2590,31 +2400,9 @@
 			(uuid "c5ab6284-d04d-46a5-9d7a-0da60a6a8e63")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "#PWR015")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR015")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -2631,7 +2419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf9e2407-10cc-4002-b168-59c42273359c")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR054"
 			(at 132.08 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2689,21 +2477,9 @@
 			(uuid "5d34de65-5bb4-4384-80af-5a46614d1e64")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR078")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR078")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -2792,31 +2568,9 @@
 			(uuid "7d7eb667-5147-4277-8418-6eaa44e28a6d")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "R27")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "R24")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "R27")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "R27")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -2896,21 +2650,9 @@
 			(uuid "05b6d87e-3428-498e-bcb7-08c46e5f3634")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "C58")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "C21")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -3001,31 +2743,9 @@
 			(uuid "154db281-a80e-437e-b48a-9504f54b35e2")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "R7")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "R23")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "R7")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -3042,7 +2762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1e3cd22-cc0b-408a-a111-5beef9c03ce8")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR056"
 			(at 135.89 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3100,31 +2820,9 @@
 			(uuid "4c0e0265-3e64-45e2-964e-1f020dcb609a")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "#PWR077")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "#PWR077")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "#PWR077")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -3204,31 +2902,9 @@
 			(uuid "80d8c340-2440-4a92-9943-a5a28aba0a9a")
 		)
 		(instances
-			(project "KalmanFilter_1.1"
-				(path "/198b6fa0-cf95-4ccb-976f-e20eeef71544/9e7bb985-5a49-4213-b4e6-c8f92898cdfb"
-					(reference "C39")
-					(unit 1)
-				)
-			)
 			(project "GPIO"
 				(path "/2bd84acf-e307-4682-8b5d-2b8d554630d8/012d1fc5-5ea6-49b8-978f-3fff2326c857"
 					(reference "C23")
-					(unit 1)
-				)
-			)
-			(project "KalmanFilter"
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/91b1974c-acba-44c8-a329-1ec47c4c8bf2"
-					(reference "C39")
-					(unit 1)
-				)
-				(path "/8c7de035-6293-4b6e-84f0-056451a01d01/e7da90ae-bfc7-45cc-b3cb-618800ac2514"
-					(reference "C39")
-					(unit 1)
-				)
-			)
-			(project "Power_Supply"
-				(path "/f17c9c0a-a24f-4114-b96a-e3c7dbb26c3b/cc921275-1818-4b36-b742-c1d4f6c637cb"
-					(reference "C4")
 					(unit 1)
 				)
 			)
