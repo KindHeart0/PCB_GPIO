@@ -5,7 +5,6 @@
 - Application: Microcontroller-based GPIO and communication interface board
 - Organization: TomiRobo, University of Toyama
 - Status: Design under review
-- PCB manufacturing support: JLCPCB
 
 ## Hardware
 

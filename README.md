@@ -77,7 +77,7 @@ This revision is under review. Electrical and layout checks flag CAN signal and 
 
 ## 9. Acknowledgements
 
-Component footprints were sourced from [Ultra Librarian](https://www.ultralibrarian.com/). PCB manufacturing support was provided by JLCPCB. This project was developed as part of TomiRobo at the University of Toyama.
+Component footprints were sourced from [Ultra Librarian](https://www.ultralibrarian.com/). This project was developed as part of TomiRobo at the University of Toyama.
 
 ## 10. License
 
